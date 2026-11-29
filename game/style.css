@@ -1,0 +1,66 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0e1626;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  padding: 8px 12px;
+  background: #141d31;
+  border-bottom: 2px solid #2a3a5c;
+}
+
+#toolbar button {
+  padding: 7px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #f4ead8;
+  background: #26355a;
+  border: 1px solid #3d517c;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#toolbar button:hover { background: #32467a; }
+
+#toolbar button.active {
+  background: #ffd166;
+  color: #1d2b4a;
+  border-color: #ffd166;
+}
+
+#toolbar #send-cart {
+  background: #2e7d4f;
+  border-color: #2e7d4f;
+}
+
+#toolbar #send-cart:hover { background: #35935d; }
+
+#toolbar .sep {
+  width: 2px;
+  height: 24px;
+  background: #3d517c;
+  margin: 0 4px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: calc(100% - 53px);
+  touch-action: none;
+}
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
